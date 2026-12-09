@@ -26,4 +26,4 @@ gh release create vX.Y.Z --generate-notes dist/*
 
 Le jeton vit dans **1Password**, coffre `oto`, item « PyPI publication oto-core et oto-cli »
 (migré depuis SOPS le 16/09/2026). La copie SOPS existe encore en lecture seule et n'est plus la
-référence — cf. `/data/infra/docs/secrets.md`.
+référence — cf. la doc d'infra (privée).

@@ -57,7 +57,7 @@ Résolution par provider (`oto config provider secrets <sops|file|scaleway>`) :
 ⚠️ **`sops` reste le défaut du CODE** (`oto.config.get_provider()`), alors que **SOPS est déprécié comme coffre** :
 lecture seule, aucune écriture nouvelle — le coffre de référence est 1Password, et le boot serveur lit Scaleway. Les
 deux affirmations sont vraies en même temps : la doctrine 1P n'est pas encore branchée dans `oto` (un provider reste à
-écrire). Voir `/data/infra/docs/secrets.md`.
+écrire). Voir la doc d'infra (privée).
 
 ⚠️ **Mode serveur** : `OTO_CONFIG_DISABLE_SOPS=1` ⇒ `get_secret` ne résout **que** l'env du process (ni SOPS ni
 `secrets.env`) et `require_secret` échoue fort. Posé par l'unit d'oto-backend : ses credentials vivent dans son coffre
