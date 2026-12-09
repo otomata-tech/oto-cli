@@ -1,5 +1,7 @@
 # oto — CLI toolkit for AI agents
 
+> **Archived.** This CLI is no longer maintained: it is replaced by the oto MCP server and by [oto.now](https://oto.now). The last release stays available on PyPI.
+
 Your LLM already uses `gh` for GitHub, `aws` for AWS, `gcloud` for GCP.
 **oto** covers the long tail — the SaaS products that don't have a CLI.
 
